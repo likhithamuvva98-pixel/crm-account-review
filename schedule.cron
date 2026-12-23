@@ -1,0 +1,4 @@
+# Runs every day at 7:00 AM and keeps a log.
+# To turn it on: replace /path/to/bellhaven-crm-sync, then run: crontab schedule.cron
+# (that command replaces any schedule you already have)
+0 7 * * * cd /path/to/bellhaven-crm-sync && python3 run_daily.py >> daily.log 2>&1
